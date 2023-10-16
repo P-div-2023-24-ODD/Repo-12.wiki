@@ -3,15 +3,15 @@
 
 |Sl.no.| Questions | Answers | Objective | Function | Constraint|
 |----- | --------- | ------- | -- -------| -- ------| ----------|
-|1 | what is your need statement? | paper cutting machine |   |   | | 
+|1 | what is your need statement? | paper cutting machine |   |   |  | 
 |2 | what is your budget? | less than or equal to 5k |   |   | yes|
 |3 | what should be the weight of the machine? | less than or equal to 4kg |   |   | yes|
 |4 | what should be the space requirement for the machine? | 2-3 sqft |   |   | yes|
 |5 | what should be the colour of the machine? | blue |   |   | yes|
 |6 | whether the machine should be portable? | yes | yes |   |  
-|7 | should the machine be manhandled or semi automatic? | semi automatic | yes |   |  |
+|7 | should the machine be manhandled or semi automatic? | semi automatic | yes |   |   |
 |8 | should the sensors be used? | yes | yes |   |  
-|9 | should it be electric or work on battery supply? | both | yes |   |  |
+|9 | should it be electric or work on battery supply? | both | yes |   |   |
 |10 | should it involve payment methods? | yes |   | yes |  
 |11 | should it accept various paper sizes? | yes |   | yes |  
 |12 | how many papers should be cut at a time? | 10 |   |   | yes|
