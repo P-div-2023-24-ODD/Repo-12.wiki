@@ -18,10 +18,10 @@
 ** 4.3 MORPHOLOGICAL CHART **
 
 
-| FUNCTION / SUBFUNCTION | MEAN 1 | MEAN 2| MEAN 3 | MEAN 4 |
+|FUNCTION / SUBFUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |________________________|________|_______|________|________|
-| HANDLE MACHIENE | PAPER ARRANGEMENT | PAPER CUTTING | CLEANING WASTE |
-| DISPLAY |_____________|____________|______________|__________________|
-| COLLECTOR | WASTE COLLECTOR | PAPERS AFTER CUTTING | | |
-| INDICATE |__________|__________|_________|__________|
-| PAYMENT |___________|____________|___________|_________|
+|HANDLE MACHIENE|PAPER ARRANGEMENT|PAPER CUTTING|CLEANING WASTE|
+|DISPLAY|_____________|____________|______________|__________________|
+|COLLECTOR|WASTE COLLECTOR|PAPERS AFTER CUTTING| | |
+|INDICATE|__________|__________|_________|__________|
+|PAYMENT|___________|____________|___________|_________|
