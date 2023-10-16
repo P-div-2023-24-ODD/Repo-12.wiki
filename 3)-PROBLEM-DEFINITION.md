@@ -45,6 +45,7 @@ paper cutting machine should be semi automatic, it should be portable and it mus
 |5|The machine should cut 10 papers at a time|
 |6|The duration of time taken to manufacture one machine is 3 months|
 |7|It should work for 4 hours continuously|
+
 ###Problem definition version 1.2
 The budget of the machine is less than or equal to 5000 rs. and the weight of the machine should be less than or equal to 4kg. The machine should take 2-3 sq.ft of space and the colour of the machine is blue. The machine should cut 10 papers at a time. The duration of time taken to manufacture one machine is 3 months and the machine should work for 4 hours continuously
 
@@ -55,5 +56,6 @@ The budget of the machine is less than or equal to 5000 rs. and the weight of th
 |2|The machine should accept various paper sizes|
 |3|The machine should have paper count|
 |4|The machine should be smooth operation|
+
 ###Problem definition version 1.3
 The machine must involve payment methods and the machine must accept various paper sizes. The machine should have paper count and the machine must be smooth operating
