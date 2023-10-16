@@ -32,6 +32,7 @@
 |4|It should work on both battery and electric supply|
 |5|It should have space for storage of papers|
 |6|It should be user friendly|
+
 ### Problem definition version 1.1
 paper cutting machine should be semi automatic, it should be portable and it must work with sensors. The machine should work on both battery and electric supply and it should have space for storage of papers. The machine should be user friendly.
 
