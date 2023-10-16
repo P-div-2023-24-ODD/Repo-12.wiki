@@ -1,11 +1,6 @@
 |SPECIFICATIONS|PERSON 1|PERSON 2|PERSON 3|PERSON 4|PERSON 5|
 |--------------|--------|--------|--------|--------|--------|
-|IMAGE|
-![img-20231016](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/e8e9e56a-ff96-4afe-91ed-4a0509ff9ef9)
-![IMG-20231016-WA0010](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/65bbe119-8208-4e72-9dea-696167851d3c)
-![IMG-20231016-WA0009](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/66cd46be-50fa-4358-ba1b-561769acbf75)
-![IMG_20231016_095209_376](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/12ee988d-f678-4c5b-ad44-fa0392bd7b1e)
-![IMG-20231016-WA0011](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/3e5ce75b-d435-4588-beea-895ca6c1bd3c)
+|IMAGE|![img-20231016](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/e8e9e56a-ff96-4afe-91ed-4a0509ff9ef9)|![IMG-20231016-WA0010](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/65bbe119-8208-4e72-9dea-696167851d3c)|![IMG-20231016-WA0009](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/66cd46be-50fa-4358-ba1b-561769acbf75)|![IMG_20231016_095209_376](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/12ee988d-f678-4c5b-ad44-fa0392bd7b1e)|![IMG-20231016-WA0011](https://github.com/P-div-2023-24-ODD/Repo-12/assets/147529153/3e5ce75b-d435-4588-beea-895ca6c1bd3c)|
 |NAME|SURABHI PETKAR|SOUJANYA SHIVASHIMPI|RACHANA BIRADAR|SUPRITH KONDAGULI|RAMESH AINAPUR|
 |ADDRESS|KLE TECH UNIVERSITY|KLE TECH UNIVERSITY|KLE TECH UNIVERSITY|KLE TECH UNIVERSITY|KLE TECH UNIVERSITY|
 |EMAIL|01fe23bci109@kletech.ac.in|01fe23bee076@kletech.ac.in|01fe23bee072@kletech.ac.in|01fe23bee084@kletech.ac.in|01fe23bee083@kletech.ac.in|
