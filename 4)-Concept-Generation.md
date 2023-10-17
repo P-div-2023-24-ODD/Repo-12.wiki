@@ -35,6 +35,7 @@
 ** 4.4 GENERATED CONCEPTS **
 
 DESIGN 1 
+![IMG-20231015-WA0059](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146170330/c64660f7-01d7-4ea7-b806-fab3d854fcfa)
 
 
 
@@ -45,6 +46,7 @@ DESIGN 1
 
 
 DESIGN 2
+![IMG_20231017_200452](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146170330/1ff6f0d8-e419-48a9-a87a-208e41876e95)
 
 
 
@@ -54,6 +56,7 @@ DESIGN 2
 
 DESIGN 3
 
+![IMG_20231017_200612](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146170330/03693ebb-ab6f-42cd-a53b-26cb67296b64)
 
 
 
@@ -65,6 +68,7 @@ DESIGN 3
 
 DESIGN 4
 
+![IMG-20231015-WA0000](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146170330/386b755f-15c4-45ac-b710-dbfb8963c3f0)
 
 
 
