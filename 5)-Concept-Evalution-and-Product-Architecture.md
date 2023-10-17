@@ -9,6 +9,12 @@
 |Use of stand parts|    4    |
 |cost              |    2    |
 
+Reference diagram 
+
+![Screenshot_2023_1017_205413](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146170330/497b9cb0-7a8b-47ee-ac3d-8e3d057898a7)
+
+
+
 Task 2 - Write Pugh Chart for the 4 alternative designs shown in the figure 
 | Design Objectives       |    Weights   |   Design 1 |  Design 2  | Design 3 | Design 4  |
 |-------------------------|--------------|------------|------------|----------|-----------|
