@@ -20,4 +20,24 @@ Task 2 - Write Pugh Chart for the 4 alternative designs shown in the figure
 | Score (+)               |     31       |    43      |    15      |    0     |           |
 | Score (-)               |     0        |     4      |    0       |    42    |           | 
 | Total                   |    31        |    39      |   15       |   -42    |           |
-        
+             Task 3 : Justification for the scores given
+| Design No.  |        Objective              |    Scores Allocated    | Justification for the score                            |
+|-------------|-------------------------------|------------------------|--------------------------------------------------------|
+|     1       |Power Consumption              |   4                    |requires less human energy                              |
+|             |Ease of use                    |   9                    |less energy required to use                             | 
+|             |Portability                    |   12                   |easy to carry                                           |
+|             |Maintanence                    |   8                    |low maintanence                                         |
+|             |Cost                           |   2                    |cost effiecent                                          |
+|     2       |Power consumption              |   2                    |requires more human energy                              |
+|             |Ease of use                    |   9                    |the plate returns back to original position early       |
+|             |Portability                    |   6                    |easy to carry                                           |
+|             |Maintainence                   |   7                    |less maintanence                                        |
+|             |Cost                           |   0                    |cost efficent                                           |
+|      3      |Power Consumption              |   -10                  |requires lot of human energy                            |
+|             |Ease of use                    |   -18                  |requires a lot of energy to reload the gravity operator |
+|             |Portability                    |   -6                   |heavy to carry                                          |
+|             |Cost                           |    4                   |requires a lot of maintanence                           |
+|     4       |Power Consumption              |    0                   |datum                                                   |
+|             |Ease of use                    |    0                   |datum                                                   |
+|             |Portability                    |    0                   |datum                                                   |
+|             |cost                           |    0                   |datum                                                   |
