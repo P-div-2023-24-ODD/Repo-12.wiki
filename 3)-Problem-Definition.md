@@ -27,9 +27,9 @@ Table 1 : Questions and Answers
 |17|Should it be smooth operating?|yes||yes||
 
   
-** 1.2 Basic survey and requirements** 
+**1.2 Basic survey and requirements** 
 
-Table 2 : Observation from a literature survey 
+*Table 2 : Observation from a literature survey* 
 
 |Sl.no|Observation from Surveys|Requirements|
 |-----|-------------------------|------------|
@@ -40,9 +40,9 @@ Table 2 : Observation from a literature survey
 
 **1.3 Identifying client's objective**
 
-Step 1 : Prepare a list of design objectives
+*Step 1 : Prepare a list of design objectives*
 
-Table 3 : Objectives identified **
+*Table 3 : Objectives identified *
 
 
 |sl.no.|Objectives|
@@ -57,7 +57,8 @@ Table 3 : Objectives identified **
 
 
 
-**Problem definition version 1.1:-**
+**Problem definition version 1.1**
+
 Design a paper cutting machine should be semi automatic, it should be portable and it must work with sensors.It must cut the papers accurately without harming anyone. The machine should be user friendly.
 
 **1.4 Identify constraints**
@@ -77,7 +78,8 @@ Table 4 : Identify constraints
 |6|The duration of time taken to manufacture one machine is 3 months|
 |7|It should work for 4 hours continuously|
 
-**Problem definition version 1.2:- **
+**Problem definition version 1.2**
+
 Design a paper cutting machine , which can do the process accurate. It should be portable and User family. The budget of the machine is less than or equal to 5000 rs. and the weight of the machine should be less than or equal to 4kg. The machine should take 2-3 sq.ft of space and the colour of the machine is blue. The machine should cut 10 papers at a time. The duration of time taken to manufacture one machine is 3 months and the machine should work for 4 hours continuously
 
 **1.5 Establish functions**
@@ -95,5 +97,5 @@ Design a paper cutting machine , which can do the process accurate. It should be
 |04|The machine should have a storage place for the papers before and after cutting|
 
 
-**Problem definition version 1.3:- **
+**Problem definition version 1.3**
 
