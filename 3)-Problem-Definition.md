@@ -4,7 +4,7 @@
 
 **3.1 Question and Answer**
 
-Table 1 : Questions and Answers
+*Table 1 : Questions and Answers*
 
 |Sl.no.|Questions|Answers|Objective|Function|Constraint|
 |------|---------|-------|---------|--------|----------|
@@ -42,7 +42,7 @@ Table 1 : Questions and Answers
 
 *Step 1 : Prepare a list of design objectives*
 
-*Table 3 : Objectives identified *
+*Table 3 : Objectives identified*
 
 
 |sl.no.|Objectives|
@@ -63,9 +63,9 @@ Design a paper cutting machine should be semi automatic, it should be portable a
 
 **1.4 Identify constraints**
 
-Step 1 : Prepare a list of design constraints
+*Step 1 : Prepare a list of design constraints*
 
-Table 4 : Identify constraints
+*Table 4 : Identify constraints*
 
 
 |sl.no.|Constraint|
