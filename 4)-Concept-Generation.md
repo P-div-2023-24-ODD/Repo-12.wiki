@@ -26,7 +26,6 @@
 |**INDICATE**|![IMG-20231014-WA0002](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146170330/7b5e965a-64eb-4d8b-8bd0-21bdc4906ad2)
 
 ||||
-|**PAYMENT**|||||
 
 
 
