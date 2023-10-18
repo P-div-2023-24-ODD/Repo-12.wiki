@@ -59,7 +59,7 @@
 
 **Problem definition version 1.1**
 
-Design a paper cutting machine should be semi automatic, it should be portable and it must work with sensors.It must cut the papers accurately without harming anyone. The machine should be user friendly.
+*Design a paper cutting machine should be semi automatic, it should be portable and it must work with sensors.It must cut the papers accurately without harming anyone. The machine should be user friendly.*
 
 **1.4 Identify constraints**
 
@@ -80,7 +80,7 @@ Design a paper cutting machine should be semi automatic, it should be portable a
 
 **Problem definition version 1.2**
 
-Design a paper cutting machine , which can do the process accurate. It should be portable and User family. The budget of the machine is less than or equal to 5000 rs. and the weight of the machine should be less than or equal to 4kg. The machine should take 2-3 sq.ft of space and the colour of the machine is blue. The machine should cut 10 papers at a time. The duration of time taken to manufacture one machine is 3 months and the machine should work for 4 hours continuously
+*Design a paper cutting machine , which can do the process accurate. It should be portable and User family. The budget of the machine is less than or equal to 5000 rs. and the weight of the machine should be less than or equal to 4kg. The machine should take 2-3 sq.ft of space and the colour of the machine is blue. The machine should cut 10 papers at a time. The duration of time taken to manufacture one machine is 3 months and the machine should work for 4 hours continuously.*
 
 **1.5 Establish functions**
 
@@ -99,7 +99,5 @@ Design a paper cutting machine , which can do the process accurate. It should be
 
 **Problem definition version 1.3**
 
-**PROBLEM DEFINATION**
-
-Design a paper cutting machine which needs to be speed working. The machine should be small in size and user friendly. Machine should not exceed the weight of 4kg and the space consumed should be about 2-3 sq.ft . It should be portable and smooth working. The capacity of papers to be cut at a time is 10 papers. The duration taken for cutting 10 papers need to be about 45 second. The machine should be handled by 1 person. The time taken to design the machine is 3 months . The cost of manufacturing should be less than or equal to 5000/- .  The machine should display the time taken , the procedure , the details wheather the process is started or no , also should alert if papers are empty. The machine need to be semi- automatic and it should work both on battery supply and electricity.
+*Design a paper cutting machine which needs to be speed working. The machine should be small in size and user friendly. Machine should not exceed the weight of 4kg and the space consumed should be about 2-3 sq.ft . It should be portable and smooth working. The capacity of papers to be cut at a time is 10 papers. The duration taken for cutting 10 papers need to be about 45 second. The machine should be handled by 1 person. The time taken to design the machine is 3 months . The cost of manufacturing should be less than or equal to 5000/- .  The machine should display the time taken , the procedure , the details wheather the process is started or no , also should alert if papers are empty. The machine need to be semi- automatic and it should work both on battery supply and electricity.*
 
