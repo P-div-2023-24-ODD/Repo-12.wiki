@@ -13,15 +13,14 @@
 |7|should the machine be manhandled or semi automatic?|semi automatic|yes|||
 |8|should the sensors be used?|yes|yes||  
 |9|should it be electric or work on battery supply?|both|yes|||
-|10|should it involve payment methods?|yes||yes|  
-|11|should it accept various paper sizes?|yes||yes|  
-|12|how many papers should be cut at a time?|10|||yes|
-|13|what duration of time will it take for the machine to get ready?|3 months|||yes|
-|14|should it have the space for storage of papers?|yes|yes||  
-|15|should it be user friendly?|yes|yes||  
-|16|for what time should it work continuously?|4 hours|||yes|
-|17|should it have paper count or not?|yes||yes|  
-|18|should it be smooth operating?|yes||yes|  
+|10|should it accept various paper sizes?|yes||yes|  
+|11|how many papers should be cut at a time?|10|||yes|
+|12|what duration of time will it take for the machine to get ready?|3 months|||yes|
+|13|should it have the space for storage of papers?|yes|yes||  
+|14|should it be user friendly?|yes|yes||  
+|15|for what time should it work continuously?|4 hours|||yes|
+|16|should it have paper count or not?|yes||yes|  
+|17|should it be smooth operating?|yes||yes|  
 
 ###3.3 Identifying client's objective
 |sl.no.|Objectives|
@@ -53,10 +52,9 @@ The budget of the machine is less than or equal to 5000 rs. and the weight of th
 ###3.5 Establish function
 |Sl.no.|Function|
 |------|--------|
-|1|The machine must involve payment methods|
-|2|The machine should accept various paper sizes|
-|3|The machine should have paper count|
-|4|The machine should be smooth operation|
+|1|The machine should accept various paper sizes|
+|2|The machine should have paper count|
+|3|The machine should be smooth operation|
 
 ###Problem definition version 1.3
-The machine must involve payment methods and the machine must accept various paper sizes. The machine should have paper count and the machine must be smooth operating
+The machine must accept various paper sizes. The machine should have paper count and the machine must be smooth operating
