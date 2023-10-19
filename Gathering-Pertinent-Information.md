@@ -14,8 +14,16 @@
 LINK WE REFERED FROM :- https://youtu.be/EK1QZxKEcC0?si=FUKmbQemH7S9AZi9                    
 **PHOTO:-  ** 
 
+
+
 ![image](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146180399/4a077fdf-f1aa-447b-acfe-5dcc4c968ecc)
 ### CONCEPT 4: DIY PAPER CUTTING MACHINE
 COMPONENTS REQUIRED :-CARDBOARD, BLADE, CUTTER, LED BULB, METAL ROD, GEARS, WIRES, PAPER FOR SAMPLE, STAND, ADAPTER, ROLLER.         
 LINK WE REFERED FROM :-https://youtu.be/nKLpKMur9SI?si=o1QPa51YusEMtW8q                   
 **PHOTO:-**
+
+![image](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146180399/052fc6fe-b350-4ef9-a830-67fe3993d73e)
+### CONCEPT 5:-PAPER CUTTING MACHINE FROM HOMEMADE
+**COMPONENTS REQUIRED :-**ALUMINIUM CHANNELS, WOODEN BOARD, BLADE, PAPERS,SCREW DRIVER,
+**LINK WE REFFERED FROM**:-https://youtu.be/MaHTiz3qsn0?si=q3v1ALc8H2B5SVrT                 
+**PHOTO :-**
