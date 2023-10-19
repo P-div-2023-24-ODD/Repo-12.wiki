@@ -24,7 +24,7 @@ LINK WE REFERED FROM :-https://youtu.be/nKLpKMur9SI?si=o1QPa51YusEMtW8q
 
 ![image](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146180399/052fc6fe-b350-4ef9-a830-67fe3993d73e)
 ### CONCEPT 5:-PAPER CUTTING MACHINE FROM HOMEMADE
-**COMPONENTS REQUIRED :-**ALUMINIUM CHANNELS, WOODEN BOARD, BLADE, PAPERS,SCREW DRIVER,
+**COMPONENTS REQUIRED :-**ALUMINIUM CHANNELS, WOODEN BOARD, BLADE, PAPERS,SCREW DRIVER.                                                          
 **LINK WE REFFERED FROM**:-https://youtu.be/MaHTiz3qsn0?si=q3v1ALc8H2B5SVrT                 
 **PHOTO :-**
 ![image](https://github.com/P-div-2023-24-ODD/Repo-12/assets/146180399/537694d7-b56d-4cff-8c31-3a4a1470cc6c)
