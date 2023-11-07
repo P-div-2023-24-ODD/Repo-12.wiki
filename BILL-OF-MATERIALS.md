@@ -24,3 +24,6 @@
 |21|DC power jack|off the shelf(OTS)component|1A 30V |1|-|
 |22|Screw driver |off the shelf(OTS)component|2-18inches |1|-|
 |23|Insulation tape|off the shelf(OTS)component|9mmx33mm|1|-|
+|24|Resistor box assortted|off the shelf(OTS)component|1|-|
+|25|Toy servo SG90|off the shelf(OTS)component|1|-|
+|26|Two way tape |off the shelf(OTS)component|1|-|
