@@ -1,0 +1,3 @@
+|SL.NO.| Part Name /Drawing |Name of the Consumable| Specification |Qty| Fabrication process if needed|
+|------|--------------------|----------------------|---------------|---|------------------------------|
+|1|Arudino Mega 2560volts|off the shelf(OTS)component|operating voltage--5v,Digital input pins|1|-|
